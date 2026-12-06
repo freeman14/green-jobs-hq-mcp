@@ -70,7 +70,7 @@ Open **Settings → Apps & Connectors → Add connector**, enter `https://mcp.gr
   "mcpServers": {
     "green-jobs-hq": {
       "command": "npx",
-      "args": ["-y", "green-jobs-hq-mcp"]
+      "args": ["-y", "github:freeman14/green-jobs-hq-mcp"]
     }
   }
 }
