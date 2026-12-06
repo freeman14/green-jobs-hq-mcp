@@ -1,5 +1,7 @@
 # Green Jobs HQ MCP Server
 
+[![Green Jobs HQ MCP connector](https://glama.ai/mcp/connectors/com.greenjobshq/green-jobs-hq/badges/score.svg)](https://glama.ai/mcp/connectors/com.greenjobshq/green-jobs-hq)
+
 Search live climate, renewable-energy, clean-tech, and sustainability jobs worldwide directly inside **Claude**, **ChatGPT**, **Cursor**, **VS Code**, **Cline**, **Windsurf**, or any Model Context Protocol (MCP) client.
 
 - **Remote MCP endpoint (zero install):** `https://mcp.greenjobshq.com` (Streamable HTTP, stateless JSON-RPC 2.0)
